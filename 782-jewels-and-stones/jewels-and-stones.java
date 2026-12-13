@@ -1,14 +1,18 @@
 class Solution {
     public int numJewelsInStones(String jewels, String stones) {
 
-        Set<Character> st = new HashSet<>();
-        for(int i=0;i<jewels.length();i++){
-            st.add(jewels.charAt(i));
+        int l1 = jewels.length();
+        
+        Stack<Character> stk = new Stack<>();
+
+        for(int i=0;i<l1;i++){
+            stk.push(jewels.charAt(i));
         }
 
         int ans = 0;
-        for(char ch:stones.toCharArray()){
-            if(st.contains(ch)){
+
+        for(int j=0;j<stones.length();j++){
+            if(stk.contains(stones.charAt(j))){
                 ans++;
             }
         }
