@@ -1,25 +1,22 @@
 class Solution {
-    public List<List<Integer>> generate(int n) {
-
+    public List<List<Integer>> generate(int numRows) {
 
         List<List<Integer>> l = new ArrayList<>();
-        if(n==0)return l;
-        List<Integer> fl = new ArrayList<>();
-        fl.add(1);
-        l.add(fl);
-        
-        for(int i=1;i<n;i++){
-            List<Integer>ll =new ArrayList<>();
-            ll.add(1);
-            List<Integer>lastlist = l.get(l.size()-1);
-            for(int j=0;j<lastlist.size()-1;j++){
-                int fir = lastlist.get(j);
-                int sec = lastlist.get(j+1);
-                ll.add(fir + sec);
+
+        for(int i=1;i<=numRows;i++){
+
+            List<Integer>ll = new ArrayList<>();
+
+            for(int j=0;j<i;j++){
+
+                if(j==0 || j == i-1)ll.add(1);
+                else{
+                    int sum = l.get(i-2).get(j-1)+l.get(i-2).get(j);
+                    ll.add(sum);
+                } 
             }
-            ll.add(1);
             l.add(ll);
         }
-        return l;
+    return l;        
     }
 }
