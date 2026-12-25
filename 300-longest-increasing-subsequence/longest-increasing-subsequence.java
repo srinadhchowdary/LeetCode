@@ -1,6 +1,8 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
 
+        // printing the LIS
+
 
         int n = nums.length;
 
