@@ -2,7 +2,7 @@ class Solution {
     
     // Space Optimisation
     // Time Complexity : O(N x N) 
-    // Space Complexity : O(N x N)
+    // Space Complexity : O(N)
 
     public int lengthOfLIS(int[] nums) {
 
