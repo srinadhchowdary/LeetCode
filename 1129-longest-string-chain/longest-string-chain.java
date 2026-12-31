@@ -1,5 +1,8 @@
 class Solution {
 
+    // Time complexity : O(nlogn)+O(n^2 * (max len of string))
+    // Space Complexity : O(n)
+
 
     public boolean checkpossible(String word1,String word2){
 
